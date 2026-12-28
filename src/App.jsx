@@ -8,14 +8,12 @@ import StickyCTA from './components/StickyCTA';
 
 export default function App() {
   return (
-    <div className="min-h-screen bg-cream text-ink font-sans">
-      <main>
-        <Hero />
-        <AlbumGrid />
-        <MiniStory />
-        <OfferBlock />
-        <FAQ />
-      </main>
+    <div className="page">
+      <Hero />
+      <AlbumGrid />
+      <MiniStory />
+      <OfferBlock />
+      <FAQ />
       <Footer />
       <StickyCTA />
     </div>
