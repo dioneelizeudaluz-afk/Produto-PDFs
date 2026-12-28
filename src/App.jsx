@@ -1,13 +1,35 @@
+import TopBar from './components/TopBar';
+import Hero from './components/Hero';
+import AlbumsShowcase from './components/AlbumsShowcase';
+import EmotionalSection from './components/EmotionalSection';
+import InteriorPages from './components/InteriorPages';
+import HowItWorks from './components/HowItWorks';
+import Benefits from './components/Benefits';
+import Offer from './components/Offer';
+import Trust from './components/Trust';
+import FAQ from './components/FAQ';
+import FinalCTA from './components/FinalCTA';
+import Footer from './components/Footer';
+import StickyMobileCTA from './components/StickyMobileCTA';
+
 export default function App() {
   return (
-    <div style={{ minHeight: '100vh', background: '#FBF7F1', color: '#3A3A3A', padding: 40, fontFamily: 'system-ui, sans-serif' }}>
-      <h1 style={{ fontSize: 32, fontWeight: 700, marginBottom: 16 }}>
-        OLÁ — se vês isto, o React está a funcionar
-      </h1>
-      <p style={{ fontSize: 16 }}>
-        Este é um teste de isolamento. Se esta mensagem aparecer, o problema estava na configuração
-        e não nos componentes. Substitui este App.jsx pelo original depois de confirmares.
-      </p>
+    <div className="min-h-screen bg-cream text-ink font-sans">
+      <TopBar />
+      <main>
+        <Hero />
+        <AlbumsShowcase />
+        <EmotionalSection />
+        <InteriorPages />
+        <HowItWorks />
+        <Benefits />
+        <Offer />
+        <Trust />
+        <FAQ />
+        <FinalCTA />
+      </main>
+      <Footer />
+      <StickyMobileCTA />
     </div>
   );
 }
