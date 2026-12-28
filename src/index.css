@@ -1,49 +1,37 @@
-/* ===== Book mockup 3D reforçado ===== */
+/* ===== Book mockup 3D (versão simples) ===== */
 .book-3d {
   position: relative;
   transform-style: preserve-3d;
-  transition: transform 0.6s cubic-bezier(.2,.8,.2,1);
-  transform: rotateY(-10deg) rotateX(4deg);
-  transform-origin: left center;
+  transition: transform 0.5s cubic-bezier(.2,.8,.2,1);
 }
 .book-3d:hover {
-  transform: rotateY(-16deg) rotateX(6deg) translateY(-6px) scale(1.03);
+  transform: rotateY(-8deg) rotateX(2deg) translateY(-4px);
 }
 .book-3d .book-cover {
   position: relative;
-  border-radius: 3px 8px 8px 3px;
+  border-radius: 4px 10px 10px 4px;
   overflow: hidden;
-  background: #F3E9DC;
   box-shadow:
-    inset 0 0 0 1px rgba(255,255,255,0.25),
-    0 1px 0 rgba(255,255,255,0.4),
-    0 24px 36px -16px rgba(0,0,0,0.4),
-    0 10px 18px -10px rgba(0,0,0,0.3),
-    0 0 0 1px rgba(0,0,0,0.05);
+    0 1px 0 rgba(255,255,255,0.4) inset,
+    0 18px 30px -12px rgba(0,0,0,0.35),
+    0 8px 14px -8px rgba(0,0,0,0.25);
 }
-/* Lombada (parte de trás do livro) */
 .book-3d .book-cover::before {
   content: '';
   position: absolute;
   left: 0; top: 0; bottom: 0;
-  width: 16px;
-  background: linear-gradient(90deg,
-    rgba(0,0,0,0.55) 0%,
-    rgba(0,0,0,0.25) 40%,
-    rgba(255,255,255,0.08) 70%,
-    rgba(0,0,0,0.15) 100%);
-  border-radius: 3px 0 0 3px;
-  z-index: 3;
+  width: 14px;
+  background: linear-gradient(90deg, rgba(0,0,0,0.35), rgba(0,0,0,0.05));
+  border-radius: 4px 0 0 4px;
+  z-index: 2;
 }
-/* Brilho na lombada */
 .book-3d .book-cover::after {
   content: '';
   position: absolute;
-  left: 6px; top: 0; bottom: 0;
-  width: 2px;
-  background: linear-gradient(180deg, rgba(255,255,255,0.25), rgba(255,255,255,0.05));
-  z-index: 4;
-  filter: blur(0.5px);
+  right: 0; top: 0; bottom: 0;
+  width: 6px;
+  background: linear-gradient(270deg, rgba(0,0,0,0.12), transparent);
+  z-index: 2;
 }
 .book-3d .book-cover img {
   display: block;
@@ -51,12 +39,11 @@
   height: 100%;
   object-fit: cover;
 }
-/* Sombra projetada no chão */
 .book-spine-shadow {
   position: absolute;
-  left: 0; right: 0; bottom: -14px;
-  height: 18px;
-  background: radial-gradient(ellipse at center, rgba(0,0,0,0.35), rgba(0,0,0,0) 70%);
-  filter: blur(6px);
+  left: 0; right: 0; bottom: -10px;
+  height: 12px;
+  background: radial-gradient(ellipse at center, rgba(0,0,0,0.28), transparent 70%);
+  filter: blur(4px);
   z-index: -1;
 }
