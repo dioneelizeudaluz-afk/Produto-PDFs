@@ -46,15 +46,19 @@ export default function AlbumGrid() {
   };
 
   return (
-    <section className="section section-tight text-center">
-      <div className="container">
-        <h2 className="carousel-title">Os 10 modelos que recebe</h2>
-        <p className="carousel-sub">
-          Dez álbuns em formato de livro, prontos a imprimir. Deslize para ver todos.
-        </p>
+    <section id="modelos" className="py-10 sm:py-14 bg-cream">
+      <div className="max-w-5xl mx-auto px-5">
+        <div className="text-center mb-6">
+          <h2 className="font-serif text-2xl sm:text-3xl font-bold text-ink mb-1">
+            Os 10 modelos que recebe
+          </h2>
+          <p className="text-sm text-ink/70">
+            Dez álbuns em formato de livro, prontos a imprimir. Deslize para ver todos.
+          </p>
+        </div>
 
         <div
-          className="carousel-viewport"
+          className="relative"
           onMouseEnter={() => setPaused(true)}
           onMouseLeave={() => setPaused(false)}
           onTouchStart={() => setPaused(true)}
@@ -63,7 +67,7 @@ export default function AlbumGrid() {
             {ALBUMS.map((album, i) => (
               <div key={i} className="carousel-slide">
                 <div className="book-3d" style={{ '--book-bg': album.color }}>
-                  <div className="book-cover">
+                  <div className="book-cover aspect-[3/4]">
                     <img src={album.img} alt={album.title} loading="lazy" />
                     <div className="book-cover-overlay" />
                     <div className="book-cover-label">
@@ -78,7 +82,7 @@ export default function AlbumGrid() {
           </div>
         </div>
 
-        <div className="carousel-dots">
+        <div className="flex items-center justify-center gap-2 mt-2">
           {ALBUMS.map((_, i) => (
             <button
               key={i}
@@ -89,7 +93,7 @@ export default function AlbumGrid() {
           ))}
         </div>
 
-        <div style={{ marginTop: 28 }}>
+        <div className="text-center mt-7">
           <CheckoutButton size="md">QUERO ESTES 10 ÁLBUNS</CheckoutButton>
         </div>
       </div>
