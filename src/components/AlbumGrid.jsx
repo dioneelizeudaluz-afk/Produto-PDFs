@@ -1,18 +1,17 @@
 import { useEffect, useRef, useState } from 'react';
 import CheckoutButton from './CheckoutButton';
 
-// 10 imagens reais de livros / álbuns em 3D
 const ALBUMS = [
-  { title: 'Doce Espera', img: 'https://images.unsplash.com/photo-1544947950-fa07a98d237f?q=80&w=400&auto=format&fit=crop' },
-  { title: 'Primeiro Olhar', img: 'https://images.unsplash.com/photo-1532012197267-da84d127e765?q=80&w=400&auto=format&fit=crop' },
-  { title: 'Pequenos Passos', img: 'https://images.unsplash.com/photo-1512820790803-83ca734da794?q=80&w=400&auto=format&fit=crop' },
-  { title: 'Sorriso de Anjo', img: 'https://images.unsplash.com/photo-1495446815901-a7297e633e8d?q=80&w=400&auto=format&fit=crop' },
-  { title: 'Boa Noite, Bebé', img: 'https://images.unsplash.com/photo-1543002588-bfa74002ed7e?q=80&w=400&auto=format&fit=crop' },
-  { title: 'Primeiro Banho', img: 'https://images.unsplash.com/photo-1519682337058-a94d519337bc?q=80&w=400&auto=format&fit=crop' },
-  { title: 'Família Cresce', img: 'https://images.unsplash.com/photo-1507842217343-583bb7270b66?q=80&w=400&auto=format&fit=crop' },
-  { title: 'Primeiras Papinhas', img: 'https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?q=80&w=400&auto=format&fit=crop' },
-  { title: 'Brincar e Crescer', img: 'https://images.unsplash.com/photo-1535905557558-afc4877a26fc?q=80&w=400&auto=format&fit=crop' },
-  { title: 'Para Sempre Nós', img: 'https://images.unsplash.com/photo-1457369804613-52c61a468e7d?q=80&w=400&auto=format&fit=crop' }
+  { title: 'Doce Espera', img: 'https://images.unsplash.com/photo-1519689680058-324335c77eba?q=80&w=400&auto=format&fit=crop' },
+  { title: 'Primeiro Olhar', img: 'https://images.unsplash.com/photo-1544126592-807ade215a0b?q=80&w=400&auto=format&fit=crop' },
+  { title: 'Pequenos Passos', img: 'https://images.unsplash.com/photo-1515488042361-ee00e0ddd4e4?q=80&w=400&auto=format&fit=crop' },
+  { title: 'Sorriso de Anjo', img: 'https://images.unsplash.com/photo-1519340241574-2cec6aef0c01?q=80&w=400&auto=format&fit=crop' },
+  { title: 'Boa Noite, Bebé', img: 'https://images.unsplash.com/photo-1555252333-9f8e92e65df9?q=80&w=400&auto=format&fit=crop' },
+  { title: 'Primeiro Banho', img: 'https://images.unsplash.com/photo-1555252333-9f8e92e65df9?q=80&w=400&auto=format&fit=crop' },
+  { title: 'Família Cresce', img: 'https://images.unsplash.com/photo-1555252333-9f8e92e65df9?q=80&w=400&auto=format&fit=crop' },
+  { title: 'Primeiras Papinhas', img: 'https://images.unsplash.com/photo-1516627145497-ae6968895b74?q=80&w=400&auto=format&fit=crop' },
+  { title: 'Brincar e Crescer', img: 'https://images.unsplash.com/photo-1516627145497-ae6968895b74?q=80&w=400&auto=format&fit=crop' },
+  { title: 'Para Sempre Nós', img: 'https://images.unsplash.com/photo-1555252333-9f8e92e65df9?q=80&w=400&auto=format&fit=crop' }
 ];
 
 export default function AlbumGrid() {
@@ -63,7 +62,6 @@ export default function AlbumGrid() {
           onMouseEnter={() => setPaused(true)}
           onMouseLeave={() => setPaused(false)}
           onTouchStart={() => setPaused(true)}
-          style={{ perspective: '1200px' }}
         >
           <div ref={trackRef} className="carousel-track">
             {ALBUMS.map((album, i) => (
