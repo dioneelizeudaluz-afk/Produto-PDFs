@@ -1,35 +1,23 @@
-import TopBar from './components/TopBar';
 import Hero from './components/Hero';
-import AlbumsShowcase from './components/AlbumsShowcase';
-import EmotionalSection from './components/EmotionalSection';
-import InteriorPages from './components/InteriorPages';
-import HowItWorks from './components/HowItWorks';
-import Benefits from './components/Benefits';
-import Offer from './components/Offer';
-import Trust from './components/Trust';
+import AlbumGrid from './components/AlbumGrid';
+import MiniStory from './components/MiniStory';
+import OfferBlock from './components/OfferBlock';
 import FAQ from './components/FAQ';
-import FinalCTA from './components/FinalCTA';
 import Footer from './components/Footer';
-import StickyMobileCTA from './components/StickyMobileCTA';
+import StickyCTA from './components/StickyCTA';
 
 export default function App() {
   return (
     <div className="min-h-screen bg-cream text-ink font-sans">
-      <TopBar />
       <main>
         <Hero />
-        <AlbumsShowcase />
-        <EmotionalSection />
-        <InteriorPages />
-        <HowItWorks />
-        <Benefits />
-        <Offer />
-        <Trust />
+        <AlbumGrid />
+        <MiniStory />
+        <OfferBlock />
         <FAQ />
-        <FinalCTA />
       </main>
       <Footer />
-      <StickyMobileCTA />
+      <StickyCTA />
     </div>
   );
 }
